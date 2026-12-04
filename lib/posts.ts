@@ -60,6 +60,7 @@ import { reactivateOldLeads } from "@/content/posts/reactivate-old-leads";
 import { remodelingCrm } from "@/content/posts/remodeling-crm";
 import { remodelingLeadFollowUp } from "@/content/posts/remodeling-lead-follow-up";
 import { respondToNegativeReviews } from "@/content/posts/respond-to-negative-reviews";
+import { reviewRequestText } from "@/content/posts/review-request-text";
 import { roofingCrm } from "@/content/posts/roofing-crm";
 import { roofingLeadFollowUp } from "@/content/posts/roofing-lead-follow-up";
 import { roofingWebsiteDesign } from "@/content/posts/roofing-website-design";
@@ -291,6 +292,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  reviewRequestText,
   windowCleaningLeadFollow,
   concreteContractorLeadFollow,
   deckBuilderLeadFollow,
