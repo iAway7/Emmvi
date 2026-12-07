@@ -27,6 +27,7 @@ import { flooringLeadFollowUp } from "@/content/posts/flooring-lead-follow-up";
 import { garageDoorLeadFollow } from "@/content/posts/garage-door-lead-follow-up";
 import { gohighlevelForContractors } from "@/content/posts/gohighlevel-for-contractors";
 import { googleBusinessProfileFor } from "@/content/posts/google-business-profile-for-contractors";
+import { googleReviewQrCode } from "@/content/posts/google-review-qr-code";
 import { handymanLeadFollowUp } from "@/content/posts/handyman-lead-follow-up";
 import { harnessingAiWithoutCode } from "@/content/posts/harnessing-ai-without-code-how-crms-and-automation-tools-empower-online-businesses";
 import { howEmailMarketingAnd } from "@/content/posts/how-email-marketing-and-automated-series-can-increase-roi";
@@ -293,6 +294,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  googleReviewQrCode,
   reviewRequestEmail,
   reviewRequestText,
   windowCleaningLeadFollow,
