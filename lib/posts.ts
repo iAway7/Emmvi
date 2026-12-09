@@ -37,6 +37,7 @@ import { hvacCrm } from "@/content/posts/hvac-crm";
 import { hvacLeadFollowUp } from "@/content/posts/hvac-lead-follow-up";
 import { hvacMaintenanceReminders } from "@/content/posts/hvac-maintenance-reminders";
 import { hvacWebsiteDesign } from "@/content/posts/hvac-website-design";
+import { jobCompletionText } from "@/content/posts/job-completion-text";
 import { landscapingCrm } from "@/content/posts/landscaping-crm";
 import { landscapingLeadFollowUp } from "@/content/posts/landscaping-lead-follow-up";
 import { leadManagementForContractors } from "@/content/posts/lead-management-for-contractors";
@@ -294,6 +295,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  jobCompletionText,
   googleReviewQrCode,
   reviewRequestEmail,
   reviewRequestText,
