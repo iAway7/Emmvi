@@ -45,6 +45,7 @@ import { leadNurturingForContractors } from "@/content/posts/lead-nurturing-for-
 import { leadSourceTracking } from "@/content/posts/lead-source-tracking";
 import { localServicesAdsFor } from "@/content/posts/local-services-ads-for-contractors";
 import { missedCallTextBack } from "@/content/posts/missed-call-text-back";
+import { onMyWayText } from "@/content/posts/on-my-way-text";
 import { onlineBookingForContractors } from "@/content/posts/online-booking-for-contractors";
 import { paintingContractorWebsiteDesign } from "@/content/posts/painting-contractor-website-design";
 import { paintingLeadFollowUp } from "@/content/posts/painting-lead-follow-up";
@@ -295,6 +296,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  onMyWayText,
   jobCompletionText,
   googleReviewQrCode,
   reviewRequestEmail,
