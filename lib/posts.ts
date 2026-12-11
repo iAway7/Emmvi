@@ -62,6 +62,7 @@ import { quoteRequestForm } from "@/content/posts/quote-request-form";
 import { reactivateOldLeads } from "@/content/posts/reactivate-old-leads";
 import { remodelingCrm } from "@/content/posts/remodeling-crm";
 import { remodelingLeadFollowUp } from "@/content/posts/remodeling-lead-follow-up";
+import { respondToAngiLeads } from "@/content/posts/respond-to-angi-leads";
 import { respondToNegativeReviews } from "@/content/posts/respond-to-negative-reviews";
 import { reviewRequestEmail } from "@/content/posts/review-request-email";
 import { reviewRequestText } from "@/content/posts/review-request-text";
@@ -296,6 +297,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  respondToAngiLeads,
   onMyWayText,
   jobCompletionText,
   googleReviewQrCode,
