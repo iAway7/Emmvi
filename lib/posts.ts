@@ -64,6 +64,7 @@ import { remodelingCrm } from "@/content/posts/remodeling-crm";
 import { remodelingLeadFollowUp } from "@/content/posts/remodeling-lead-follow-up";
 import { respondToAngiLeads } from "@/content/posts/respond-to-angi-leads";
 import { respondToNegativeReviews } from "@/content/posts/respond-to-negative-reviews";
+import { respondToHouzzLeads } from "@/content/posts/respond-to-houzz-leads";
 import { respondToThumbtackLeads } from "@/content/posts/respond-to-thumbtack-leads";
 import { respondToYelpLeads } from "@/content/posts/respond-to-yelp-leads";
 import { reviewRequestEmail } from "@/content/posts/review-request-email";
@@ -299,6 +300,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  respondToHouzzLeads,
   respondToYelpLeads,
   respondToThumbtackLeads,
   respondToAngiLeads,
