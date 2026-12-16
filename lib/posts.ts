@@ -22,6 +22,7 @@ import { estimateFollowUpEmail } from "@/content/posts/estimate-follow-up-email"
 import { estimateFollowUpText } from "@/content/posts/estimate-follow-up-text";
 import { evChargerInstallationLeads } from "@/content/posts/ev-charger-installation-leads";
 import { evChargerInstallerWebsite } from "@/content/posts/ev-charger-installer-website";
+import { facebookLeadFollowUp } from "@/content/posts/facebook-lead-follow-up";
 import { fencingLeadFollowUp } from "@/content/posts/fencing-lead-follow-up";
 import { flooringLeadFollowUp } from "@/content/posts/flooring-lead-follow-up";
 import { garageDoorLeadFollow } from "@/content/posts/garage-door-lead-follow-up";
@@ -301,6 +302,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  facebookLeadFollowUp,
   respondToBarkLeads,
   respondToHouzzLeads,
   respondToYelpLeads,
