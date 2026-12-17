@@ -58,6 +58,7 @@ import { poolBuilderLeadFollow } from "@/content/posts/pool-builder-lead-follow-
 import { poolServiceCrm } from "@/content/posts/pool-service-crm";
 import { poolServiceLeadFollow } from "@/content/posts/pool-service-lead-follow-up";
 import { postJobFollowUp } from "@/content/posts/post-job-follow-up";
+import { pressureWashingLeadFollow } from "@/content/posts/pressure-washing-lead-follow-up";
 import { quoteFollowUp } from "@/content/posts/quote-follow-up";
 import { quoteRequestForm } from "@/content/posts/quote-request-form";
 import { reactivateOldLeads } from "@/content/posts/reactivate-old-leads";
@@ -302,6 +303,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  pressureWashingLeadFollow,
   facebookLeadFollowUp,
   respondToBarkLeads,
   respondToHouzzLeads,
