@@ -25,6 +25,7 @@ import { evChargerInstallerWebsite } from "@/content/posts/ev-charger-installer-
 import { facebookLeadFollowUp } from "@/content/posts/facebook-lead-follow-up";
 import { fencingLeadFollowUp } from "@/content/posts/fencing-lead-follow-up";
 import { flooringLeadFollowUp } from "@/content/posts/flooring-lead-follow-up";
+import { garageDoorCrm } from "@/content/posts/garage-door-crm";
 import { garageDoorLeadFollow } from "@/content/posts/garage-door-lead-follow-up";
 import { gohighlevelForContractors } from "@/content/posts/gohighlevel-for-contractors";
 import { googleBusinessProfileFor } from "@/content/posts/google-business-profile-for-contractors";
@@ -306,6 +307,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  garageDoorCrm,
   pressureWashingCrm,
   treeServiceCrm,
   handymanCrm,
