@@ -97,6 +97,7 @@ import { unlockingEfficiencyHowGohighlevel } from "@/content/posts/unlocking-eff
 import { unsoldEstimates } from "@/content/posts/unsold-estimates";
 import { voicemailGreetingForContractors } from "@/content/posts/voicemail-greeting-for-contractors";
 import { webflowVsWixThe } from "@/content/posts/webflow-vs-wix-the-ultimate-website-builder-showdown";
+import { windowCleaningCrm } from "@/content/posts/window-cleaning-crm";
 import { windowCleaningLeadFollow } from "@/content/posts/window-cleaning-lead-follow-up";
 import { zapierTheNoCode } from "@/content/posts/zapier-the-no-code-automation-revolution-for-businesses";
 
@@ -308,6 +309,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  windowCleaningCrm,
   fencingCrm,
   garageDoorCrm,
   pressureWashingCrm,
