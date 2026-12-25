@@ -12,6 +12,7 @@ import { crmForContractors } from "@/content/posts/crm-for-contractors";
 import { crmForElectricians } from "@/content/posts/crm-for-electricians";
 import { crmForPaintingContractors } from "@/content/posts/crm-for-painting-contractors";
 import { crmForPlumbers } from "@/content/posts/crm-for-plumbers";
+import { deckBuilderCrm } from "@/content/posts/deck-builder-crm";
 import { deckBuilderLeadFollow } from "@/content/posts/deck-builder-lead-follow-up";
 import { electricianLeadFollowUp } from "@/content/posts/electrician-lead-follow-up";
 import { electricianWebsiteDesign } from "@/content/posts/electrician-website-design";
@@ -310,6 +311,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  deckBuilderCrm,
   flooringCrm,
   windowCleaningCrm,
   fencingCrm,
