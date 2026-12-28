@@ -47,6 +47,7 @@ import { hvacWebsiteDesign } from "@/content/posts/hvac-website-design";
 import { jobCompletionText } from "@/content/posts/job-completion-text";
 import { landscapingCrm } from "@/content/posts/landscaping-crm";
 import { landscapingLeadFollowUp } from "@/content/posts/landscaping-lead-follow-up";
+import { landscapingWebsiteDesign } from "@/content/posts/landscaping-website-design";
 import { leadManagementForContractors } from "@/content/posts/lead-management-for-contractors";
 import { leadNurturingForContractors } from "@/content/posts/lead-nurturing-for-contractors";
 import { leadSourceTracking } from "@/content/posts/lead-source-tracking";
@@ -313,6 +314,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  landscapingWebsiteDesign,
   poolBuilderCrm,
   concreteContractorCrm,
   deckBuilderCrm,
