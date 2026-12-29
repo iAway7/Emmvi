@@ -59,6 +59,7 @@ import { paintingContractorWebsiteDesign } from "@/content/posts/painting-contra
 import { paintingLeadFollowUp } from "@/content/posts/painting-lead-follow-up";
 import { pestControlCrm } from "@/content/posts/pest-control-crm";
 import { pestControlLeadFollow } from "@/content/posts/pest-control-lead-follow-up";
+import { pestControlWebsiteDesign } from "@/content/posts/pest-control-website-design";
 import { plumberLeadFollowUp } from "@/content/posts/plumber-lead-follow-up";
 import { plumbingWebsiteDesign } from "@/content/posts/plumbing-website-design";
 import { poolBuilderCrm } from "@/content/posts/pool-builder-crm";
@@ -314,6 +315,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  pestControlWebsiteDesign,
   landscapingWebsiteDesign,
   poolBuilderCrm,
   concreteContractorCrm,
