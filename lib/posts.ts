@@ -98,6 +98,7 @@ import { top5BestAi } from "@/content/posts/top-5-best-ai-tools-for-images";
 import { top7WebDesign } from "@/content/posts/top-7-web-design-mistakes-that-are-killing-your-conversions-in-2025";
 import { treeServiceCrm } from "@/content/posts/tree-service-crm";
 import { treeServiceLeadFollow } from "@/content/posts/tree-service-lead-follow-up";
+import { treeServiceWebsiteDesign } from "@/content/posts/tree-service-website-design";
 import { turnLeadsIntoLoyal } from "@/content/posts/turn-leads-into-loyal-customers-with-funnels-automations-digital-firepower-powered-by-gohighlevel";
 import { unlockingEfficiencyHowGohighlevel } from "@/content/posts/unlocking-efficiency-how-gohighlevel-streamlines-your-business-operations";
 import { unsoldEstimates } from "@/content/posts/unsold-estimates";
@@ -315,6 +316,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  treeServiceWebsiteDesign,
   pestControlWebsiteDesign,
   landscapingWebsiteDesign,
   poolBuilderCrm,
