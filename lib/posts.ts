@@ -31,6 +31,7 @@ import { flooringCrm } from "@/content/posts/flooring-crm";
 import { flooringLeadFollowUp } from "@/content/posts/flooring-lead-follow-up";
 import { garageDoorCrm } from "@/content/posts/garage-door-crm";
 import { garageDoorLeadFollow } from "@/content/posts/garage-door-lead-follow-up";
+import { garageDoorWebsiteDesign } from "@/content/posts/garage-door-website-design";
 import { gohighlevelForContractors } from "@/content/posts/gohighlevel-for-contractors";
 import { googleBusinessProfileFor } from "@/content/posts/google-business-profile-for-contractors";
 import { googleReviewQrCode } from "@/content/posts/google-review-qr-code";
@@ -316,6 +317,7 @@ export type Post = {
  * README de content/rewrites/.
  */
 export const posts: readonly Post[] = [
+  garageDoorWebsiteDesign,
   treeServiceWebsiteDesign,
   pestControlWebsiteDesign,
   landscapingWebsiteDesign,
